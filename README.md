@@ -1,1 +1,1 @@
-# Algoritma-ve-Proglama-projesi
+# Algoritma-ve-Programlama-projesi
